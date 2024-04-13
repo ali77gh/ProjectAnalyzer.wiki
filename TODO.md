@@ -1,7 +1,7 @@
 # TODOs
 - [ ] Better name + Nice Logo (myself)
 - [ ] Keyword counter (maybe)
-- [ ] Comment counter (out source)
+- [x] Comment counter (out source)
 - [ ] Empty line counter (out source)
 - [ ] Installable with ‘cargo install’ for all platforms (out source)
 - [ ] More compact table (result row  in one line) (out source)
